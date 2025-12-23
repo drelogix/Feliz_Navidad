@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drelogix Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="logo">Drelogix</div>
+
+      <nav class="menu">
+        <a href="#" class="active">Dashboard</a>
+        <a href="#">Proyectos</a>
+        <a href="#">Clientes</a>
+        <a href="#">Ajustes</a>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Topbar -->
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <h1>Dashboard</h1>
+        <button class="theme-btn" id="themeBtn">🌙</button>
+      </header>
+
+      <!-- Cards -->
+      <section class="cards">
+        <div class="card">
+          <h3>Usuarios</h3>
+          <p class="number">1,240</p>
+          <button class="details-btn">Ver detalles</button>
+        </div>
+
+        <div class="card">
+          <h3>Ventas</h3>
+          <p class="number">$8,530</p>
+          <button class="details-btn">Ver detalles</button>
+        </div>
+
+        <div class="card">
+          <h3>Proyectos</h3>
+          <p class="number">12</p>
+          <button class="details-btn">Ver detalles</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <h2>Detalles</h2>
+        <p>Información del módulo seleccionado.</p>
+        <button class="close-btn" id="closeModal">Cerrar</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
